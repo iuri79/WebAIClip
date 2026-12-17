@@ -1,0 +1,15 @@
+# Build artifacts
+/bin/
+*.test
+*.out
+
+# Local development
+.codegraph/
+
+# IDEs and editors
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
